@@ -1,0 +1,5 @@
+classe,demandes,servies,rejetees,annulees,taux_service_pct,trajet_moyen_min,attente_moyenne_min,attente_max_min,prets_au_depart_pct,energie_livree_pct,manque_moyen_kWh,energie_trajet_kWh
+R,69,64,4,1,92.8,20.3,12.0,106.2,62.3,92.1,2.96,177.8
+P,59,57,2,0,96.6,20.7,9.0,72.6,81.4,96.1,1.09,132.2
+C,26,25,1,0,96.2,22.3,8.5,51.8,57.7,90.3,3.45,69.5
+Total,154,146,7,1,94.8,20.8,10.2,106.2,68.8,93.1,2.31,379.5

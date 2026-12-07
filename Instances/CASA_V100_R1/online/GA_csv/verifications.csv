@@ -1,0 +1,10 @@
+contrainte,violations,ecart_max
+Puissance station <= P_s^max (station_limit),0,0.0
+Puissance véhicule <= P̄ (power_upper),0,0.0
+Une borne = un véhicule à la fois (one_ev_per_point),0,0.0
+Branchement après l'arrivée (start_after_arrival),0,0.0
+Débranchement avant le départ t_d,0,0.0
+S <= S_tar (soc_bounds),0,0.0
+Pas de débranchement avant S_tar (end_at_target),0,0.0
+Station joignable (reachable_set),0,0.0
+(info) ψ_c non atteint pour un véhicule servi,16,0.0
